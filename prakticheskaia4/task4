@@ -1,0 +1,7 @@
+sh = int(input())  # количество школьников
+m = int(input())  # количество мандаринов
+
+per_schoolchild = sh // m
+remainder = sh % m
+print(per_schoolchild)
+print(remainder)
