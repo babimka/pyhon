@@ -1,0 +1,4 @@
+s = int(input())
+
+compart = (s - 1) // 4 + 1
+print(compart)
