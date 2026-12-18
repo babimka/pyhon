@@ -1,0 +1,19 @@
+try:
+    name = input("Введите ФИО: ")
+    age = int(input("Введите возраст: "))
+    group = input("Введите группу: ")
+    avg_grade = float(input("Введите средний балл: "))
+    favorite_subject = input("Введите любимый предмет: ")
+
+    student = {
+        "name": name,
+        "age": age,
+        "group": group,
+        "avg_grade": avg_grade,
+        "favorite_subject": favorite_subject
+    print("\nАнкета студента:")
+    for key, value in student.items():
+        print(f"{key}: {value} ({type(value).__name__})")
+
+except ValueError:
+    print("Ошибка: возраст должен быть целым числом, а средний балл — числом.")
