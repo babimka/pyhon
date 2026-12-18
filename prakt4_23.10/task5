@@ -1,0 +1,5 @@
+shop_list = ["хлеб", "молоко", "яйца"]
+shop_list.append("сыр")
+print("Список покупок:", shop_list)
+uni_items = set(shop_list)
+print("Множество уникальных продуктов:", uni_items)
